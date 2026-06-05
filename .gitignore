@@ -1,12 +1,15 @@
+#For Env
 .env
 .env.local
 .env.*.local
 
+#For Frontend Modules
 frontend/node_modules/
 frontend/dist/
 frontend/build/
 .eslintcache
 
+#For Backend Modules
 backend/__pycache__/
 backend/*.pyc
 backend/*.pyo
